@@ -21,4 +21,5 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 ### etc:
 ## Features:
 ## Blocks/items:
-[[Data Cables|data cables]]
+[[Data Cables]]
+[[Power Module]]
