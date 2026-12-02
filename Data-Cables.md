@@ -1,4 +1,4 @@
-Data cables are the main way to [[connect to peripherals]] in CC:CE.
+Data cables are the main way to [[connect to peripherals|Connecting to peripherals]] in CC:CE.
 
 Data cables do NOT transmit power.
 
