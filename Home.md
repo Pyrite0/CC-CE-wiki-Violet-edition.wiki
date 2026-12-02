@@ -1,6 +1,6 @@
 # CC:CE Wiki Violet edition!
 ## Table of contents
-1. [What is Computer Craft: Computer Energetics?](#What-is-Computer-Craft:-Computer-Energetics?)
+1. [What is Computer Craft: Computer Energetics?](https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#what-is-computer-craft-computer-energetics)
 2. cee API
 3. Features
 4. Blocks/items
