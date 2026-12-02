@@ -13,9 +13,9 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 
 [[cee.setVoltage()|cee.setVoltage]]
 
-[[cee.getAmperage()|cee.getAmperage]]
+[[cee.getCurrent()|cee.getCurrent]]
 
-[[cee.setAmperage()|cee.setAmperage]]
+[[cee.setCurrent()|cee.setCurrent]]
 
 ### Peripherals:
 ### etc:
