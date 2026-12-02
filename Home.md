@@ -9,6 +9,8 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 ## cee API:
 ### Power:
 [[cee.getVoltage()|cee.getVoltage]]
+### Peripherals:
+### etc:
 ## Features:
 ## Blocks/items:
 [[Data Cables|data cables]]
