@@ -1,4 +1,4 @@
-# <img width="128" height="128" alt="cc-ce addon icon" src="https://github.com/user-attachments/assets/2d591428-5ec8-4015-b511-c6f6b96d7eea" /> CC:CE Wiki Violet edition! 
+# CC:CE Wiki Violet edition! 
 
 ## Table of contents:
 1. [[What is Computer Craft: Computer Energetics?|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#what-is-computer-craft-computer-energetics]]
