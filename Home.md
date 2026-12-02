@@ -3,12 +3,10 @@
 1. [What is Computer Craft: Computer Energetics?](#What-is-Computer-Craft:-Computer-Energetics?)
 2. cee API
 3. Features
-4. Blocks/items index
+4. Blocks/items
 ## What is Computer Craft: Computer Energetics?
 Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC:T) and Create: Electro Energetics (CEE) which adds computers that require CEE electricity, a new system for wrapping CC:T peripherals, a modular server system, radio, speakers, and the ability to output power with Lua.
-
-## Index:
-
-### Blocks/items:
-
+## cee API
+## Features
+## Blocks/items:
 [[data cables]]
