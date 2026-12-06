@@ -19,6 +19,7 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 * [[cee.setCurrent()]]
 ### Peripherals (API):
 * [[cee.getPeripheral()]]
+* [[cee.getPeripherals()]]
 * [[cee.getSpeaker()]]
 * [[cee.getSpeakers()]]
 * [[cee.getMonitor()]]
