@@ -10,14 +10,23 @@
 Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC:T) and Create: Electro Energetics (CEE) which adds computers that require CEE electricity, a new system for wrapping CC:T peripherals, a modular server system, radio, speakers, and the ability to output power with Lua.
 ## API:
 ### Electricity:
-[[cee.getVoltage()|cee.getVoltage]]
+* [[cee.getVoltage()|cee.getVoltage]]
 
-[[cee.setVoltage()|cee.setVoltage]]
+* [[cee.setVoltage()|cee.setVoltage]]
 
-[[cee.getCurrent()|cee.getCurrent]]
+* [[cee.getCurrent()|cee.getCurrent]]
 
-[[cee.setCurrent()|cee.setCurrent]]
+* [[cee.setCurrent()|cee.setCurrent]]
 ### Peripherals (API):
+* cee.getPeripheral()
+* cee.getSpeaker()
+* cee.getSpeakers()
+* cee.getMonitor()
+* cee.getMonitors()
+## Data
+* cee.fabricSend()
+* cee.fabricBroadcast()
+* cee.hubSendAll()
 ## Peripherals (Blocks):
 [[Power Module]]
 ## Data cables/Connecting peripherals:
