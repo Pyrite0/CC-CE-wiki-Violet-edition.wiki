@@ -5,6 +5,7 @@
 * [[Electricity|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#electricity]]
 * [[Peripherals (API)|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#peripherals-api]]
 3. [[Peripherals (Blocks)|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#peripherals-blocks]]
+4. [[Data Cables/Connecting peripherals|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#]]
 ## What is Computer Craft: Computer Energetics?:
 Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC:T) and Create: Electro Energetics (CEE) which adds computers that require CEE electricity, a new system for wrapping CC:T peripherals, a modular server system, radio, speakers, and the ability to output power with Lua.
 ## API:
@@ -18,6 +19,5 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 [[cee.setCurrent()|cee.setCurrent]]
 ### Peripherals (API):
 ## Peripherals (Blocks):
-[[Data Cables]]
-
 [[Power Module]]
+## Data cables/Connecting peripherals
