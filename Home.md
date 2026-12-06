@@ -4,6 +4,7 @@
 2. [[API|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#api]]
 * [[Electricity|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#electricity]]
 * [[Peripherals (API)|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#peripherals-api]]
+* [[Data|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#data]]
 3. [[Peripherals (Blocks)|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki/#peripherals-blocks]]
 4. [[Data Cables/Connecting peripherals|https://github.com/Pyrite0/CC-CE-wiki-Violet-edition/wiki#data-cablesconnecting-peripherals]]
 ## What is Computer Craft: Computer Energetics?:
@@ -23,7 +24,7 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 * cee.getSpeakers()
 * cee.getMonitor()
 * cee.getMonitors()
-## Data
+### Data
 * cee.fabricSend()
 * cee.fabricBroadcast()
 * cee.hubSendAll()
