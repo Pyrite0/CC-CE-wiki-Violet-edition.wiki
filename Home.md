@@ -20,4 +20,4 @@ Computer Craft: Computer Energetics (CC:CE) is an add-on bridging CC:Tweaked (CC
 ### Peripherals (API):
 ## Peripherals (Blocks):
 [[Power Module]]
-## Data cables/Connecting peripherals
+## Data cables/Connecting peripherals:
